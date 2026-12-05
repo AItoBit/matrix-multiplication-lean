@@ -1,6 +1,9 @@
 name = "MatrixMultiplication"
 version = "0.1.0"
-defaultTargets = ["Bilinearization"]
+defaultTargets = ["Bilinearization", "QuotientCoefficients"]
 
 [[lean_lib]]
 name = "Bilinearization"
+
+[[lean_lib]]
+name = "QuotientCoefficients"
