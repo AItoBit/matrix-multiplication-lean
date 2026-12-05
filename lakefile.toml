@@ -1,0 +1,6 @@
+name = "MatrixMultiplication"
+version = "0.1.0"
+defaultTargets = ["Bilinearization"]
+
+[[lean_lib]]
+name = "Bilinearization"
